@@ -1,0 +1,79 @@
+1. What is the difference between forEach and for...of? When would you use each?
+
+                                          ANS: 
+forEach loop:
+ The forEach() method is also used to loop through arrays, but it uses a function differently 
+ than the classic "for loop". It passes a callback function for each element of an array together
+ with the below parameters:
+ Current Value (required): The value of the current array element
+ Index (optional): The index number of the current element
+ Array (optional): The array object the current element belongs to
+
+for...of:
+ is a loop in JavaScript used to iterate over any iterable (arrays, strings, Sets, Maps, etc.). 
+ It allows you to access each element directly, supports break and continue, and can be used with
+ await inside an async function. Use it when you need full control over the loop or want to 
+ iterate over non-array iterables.
+ 
+ 2. What is hoisting and what is the Temporal Dead Zone (TDZ)? Explain with examples. (0.5 Grade)
+                             
+                              ANS:
+Hoisting:
+Hoisting refers to JavaScript giving higher precedence to the declaration of variables, classes, 
+and functions during a program’s execution.Hoisting makes the computer process declarations before
+any other code.
+
+A temporal dead zone (TDZ):
+ is the area of a block where a variable is inaccessible until the moment the computer completely
+ initializes it with a value.
+ Suppose you attempt to access a variable before its complete initialization. In such a case,
+ JavaScript will throw a ReferenceError.So, to prevent JavaScript from throwing such an error,
+ you’ve got to remember to access your variables from outside the temporal dead zone
+
+ 3. What are the main differences between == and ===?
+                     
+                               ANS:
+
+The == operator:
+ is known as the loose equality operator. It compares two values for equality 
+after performing type coercion, meaning it converts the values to the same type before comparing 
+them.
+
+The === operator:
+ is called the strict equality operator. It checks for equality without type conversion, 
+ meaning both the value and the type must be exactly the same for the comparison to return true.
+
+
+ 4. Explain how try-catch works and why it is important in async operations. 
+                       
+                                    ANS:
+
+try-catch is used in JavaScript to handle errors. Code inside the try block is executed normally, 
+and if an error occurs, the catch block runs instead of crashing the program.
+
+In async operations (like Promises or API calls), errors may occur during execution. When using 
+async/await, try-catch is important because it prevents the application from stopping and allows 
+proper error handling.
+
+
+5. What’s the difference between type conversion and coercion? Provide examples of each. 
+
+
+                                 ANS:
+
+
+Type Conversion:
+Type Conversion is the process in JavaScript in which the data type of the variables is converted 
+from one type to another type manually. This is also known as explicit type casting.
+
+-Performed manually by the programmer.
+-Uses built-in JavaScript methods like Number(), String(), and Boolean().
+-Ensures control over data types in code.
+
+Type Coercion:
+Type coercion is the automatic conversion of one data type to another by JavaScript during 
+operations. This is also known as implicit type casting.
+
+-Performed automatically by JavaScript.
+-Happens mostly in comparison and arithmetic operations.
+-Can lead to unexpected results if not handled properly.
